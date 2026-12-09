@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 const Home = () => {
     const home_row_2_heading = "home-row-2-heading col-12 col-lg-10 py-5 pl-sm-5 mx-auto";
     const hr2h_li = "py-3 pl-5";
@@ -50,7 +52,7 @@ const Home = () => {
             </div>
             <div className="container-fluid row-4">
                 <div className="col-12 py-3 py-md-5">
-                    <a href="contacts"><button className="call-us-now btn px-5 py-3">CALL US NOW!</button></a>
+                    <Link to="/contacts"><button className="call-us-now btn px-5 py-3">CALL US NOW!</button></Link>
                 </div>
             </div>
             <div className="container-fluid row-5">
@@ -187,7 +189,7 @@ const Home = () => {
             </div>
             <div className="container-fluid row-4">
                 <div className="col-12 py-3 py-md-5">
-                    <a href="contacts.php"><button className="call-us-now btn px-5 py-3">CALL US NOW!</button></a>
+                    <Link to="/contacts"><button className="call-us-now btn px-5 py-3">CALL US NOW!</button></Link>
                 </div>
             </div>
         </div>
