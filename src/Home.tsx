@@ -50,7 +50,7 @@ const Home = () => {
             </div>
             <div className="container-fluid row-4">
                 <div className="col-12 py-3 py-md-5">
-                    <a href="contacts.php"><button className="call-us-now btn px-5 py-3">CALL US NOW!</button></a>
+                    <a href="contacts"><button className="call-us-now btn px-5 py-3">CALL US NOW!</button></a>
                 </div>
             </div>
             <div className="container-fluid row-5">
